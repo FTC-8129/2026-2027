@@ -48,7 +48,7 @@ public class DriveConstants {
      */
     public static double WHEEL_RADIUS = 2.05; // in
     public static double GEAR_RATIO = 1; // output (wheel) speed / input (motor) speed
-    public static double TRACK_WIDTH = 13.68; // in
+    public static double TRACK_WIDTH = 17.04; // in
 
     /*
      * These are the feedforward parameters used to model the drive motor behavior. If you are using
@@ -88,10 +88,10 @@ public class DriveConstants {
      * You are free to raise this on your own if you would like. It is best determined through experimentation.
      
      */
-    public static double MAX_VEL = 56.931942068354225;
-    public static double MAX_ACCEL = 56.931942068354225;
-    public static double MAX_ANG_VEL = Math.toRadians(210.44903225806448);
-    public static double MAX_ANG_ACCEL = Math.toRadians(210.44903225806448);
+    public static double MAX_VEL = 52;
+    public static double MAX_ACCEL = 52;
+    public static double MAX_ANG_VEL = Math.toRadians(205);
+    public static double MAX_ANG_ACCEL = Math.toRadians(205);
 
 
     public static double encoderTicksToInches(double ticks) {
